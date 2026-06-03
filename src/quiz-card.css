@@ -1,0 +1,80 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+   
+}
+.question{
+    margin-bottom:10px;
+}
+
+.question h2{
+    color:#30386d;
+    font-size:22px;
+}
+
+.options{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+    padding-bottom:20px;
+     border-bottom:1px solid #d9d9d9;
+}
+
+.options button
+{
+    background-color: white;
+    color: #D6DBF5;
+    border: #293264 solid 2px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    width: auto;
+}
+
+.options button.selected {
+    background-color: #D6DBF5;
+    color: white;
+}
+
+.options button.correct {
+    background-color: #94D82D;
+    color: white;
+    border-color: #94D82D;
+}
+
+.options button.incorrect {
+    background-color: #FF6B6B;
+    color: white;
+    border-color: #FF6B6B;
+}
+
+.options button:disabled {
+    cursor: not-allowed;
+}
+
+.check-btn {
+    background-color: #4D5B9E;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.check-btn:hover:not(:disabled) {
+    background-color: #3b4a7a;
+}
+
+.check-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.quiz-container{
+    padding: 8px;
+}
+

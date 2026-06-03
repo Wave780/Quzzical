@@ -1,0 +1,57 @@
+
+body{
+    padding: 40px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+h1{
+    color: #293264;
+    font-size: 2.6rem;
+    font-weight: 800;
+
+}
+p{
+    color: #293264;
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+.start-page{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+     align-items: center;
+     overflow: hidden;
+     position: relative;
+
+}
+
+
+button{
+    padding: 18px 80px;
+    background-color: #4D5B9E;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+button:hover{
+    background-color: #3b4a7a;
+    transform: translateX(-2px);
+}
+
+.check-container{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    margin-top: 30px;
+}
